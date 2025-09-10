@@ -1,0 +1,23 @@
+{
+  "name": "practice-writing-unittests-thu-n",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thunguy91/practice-writing-unitTests-thu-n.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/thunguy91/practice-writing-unitTests-thu-n/issues"
+  },
+  "homepage": "https://github.com/thunguy91/practice-writing-unitTests-thu-n#readme",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
