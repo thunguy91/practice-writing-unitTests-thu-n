@@ -73,15 +73,6 @@ describe("removeItem", () => {
 
 //////////////////////////////////////////////////
 
-// function getTotalItems(cart) {
-//     //make sure cart is an array first.
-//     if (!Array.isArray(cart)){
-//         throw new Error ("Cart must be an array!");
-//     }
-//     //Use .reduce to get a cumulative number.
-//     return cart.reduce((sum,product) => sum + product.quantity, 0);
-// }
-
 describe("getTotalItems", () => {
     test("should calculate the total number of items correctly", () => {
         let cart = [
